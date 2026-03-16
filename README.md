@@ -73,4 +73,4 @@ An integrated security platform spanning 14 repositories — vulnerability scann
 
 ## Currently Building
 
-SecureFlow — an integrated security platform that combines static analysis, runtime monitoring, AI-powered threat detection, and autonomous response into a single cohesive system.
+SecureFlow  an integrated security platform that combines static analysis, runtime monitoring, AI-powered threat detection, and autonomous response into a single cohesive system.
